@@ -22,4 +22,4 @@ This is where I build those tools in the open.
 
 #### Elsewhere
 
-[Portfolio](https://adelawlam.wordpress.com) · [LinkedIn](https://www.linkedin.com/in/adelawlam/) · [Email](mailto:iadela.lam@gmail.com)
+[Portfolio](https://adelalam.com) · [LinkedIn](https://www.linkedin.com/in/adelawlam/) · [Email](mailto:iadela.lam@gmail.com)
